@@ -18,7 +18,7 @@ npm run build
 npm run deploy
 ```
 
-1. Correct assets paths in index.html file by adding https://randomscience.github.io/scrappy_investigation/. 
+1. Correct assets paths in index.html file by adding https://randomscience.github.io/nolia_health_investigation/. 
 
 2. Finally  `vite.config.ts` needs additional base link
 
